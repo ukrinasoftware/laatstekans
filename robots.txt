@@ -1,0 +1,6 @@
+# Laatste Kans: all pages may be crawled.
+User-agent: *
+Allow: /
+
+# The sitemap is served by the backend and routed through Cloudflare.
+Sitemap: https://laatstekans.online/sitemap.xml
